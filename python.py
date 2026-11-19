@@ -9,3 +9,5 @@ while(loopa and försök < 3):
     else:
         försök = försök + 1
         print('Wrong password')
+if(försök == 3):
+    print('You have to wait until you can answer again. ')
